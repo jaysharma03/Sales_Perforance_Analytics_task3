@@ -5,6 +5,23 @@ This project focuses on analyzing sales data to extract meaningful business insi
 
 ---
 
+## 🎯 Objective
+- Analyze sales data to identify trends and patterns  
+- Build interactive dashboards for better decision-making  
+- Apply SQL, Excel, and Power BI for data analysis  
+- Generate actionable business insights
+
+---
+
+## 📥 Source Dataset
+- [Profit_Growth_Analysis](https://github.com/jaysharma03/Sales_Perforance_Analytics_task3/blob/main/Sales_performance_Dashboard.pbix) 
+- Source: Kaggle 
+- Dataset Link: [SalesDataset](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final) 
+## 📂 Key Attributes  
+Order Date | Customer ID | Segment | Region | Sales | Profit | Discount | Category 
+
+---
+
 ## 🛠️ Tools & Technologies Used
 - **SQL** – Data extraction, filtering, and case-based analysis  
 - **Microsoft Excel** – Data cleaning, Pivot Tables, formulas  
@@ -12,19 +29,7 @@ This project focuses on analyzing sales data to extract meaningful business insi
 
 ---
 
-## 📂 Dataset Features (Key Attributes)
-- Order Date  
-- Customer ID  
-- Segment  
-- Region  
-- Sales  
-- Profit  
-- Discount  
-- Category
-
----
-
-## 🧮 SQL Analysis
+## 🧮 [SQL Analysis](https://github.com/jaysharma03/Sales_Perforance_Analytics_task3/blob/main/Advance_SQL_Sales_Analysis.sql)
 
 ### 🔹 Key Operations
 - Sales aggregation queries  
@@ -53,4 +58,12 @@ This project focuses on analyzing sales data to extract meaningful business insi
 - Technology category generates highest profit
 
 ---
+
+## 📸 Dashboard Preview
+![Sales Dashboard](https://github.com/jaysharma03/Sales_Perforance_Analytics_task3/blob/46a017e05ffda73659bd3ab5c187b95531de5fe5/sales_dashboard.JPG)
+
+---
+
+## 👨‍💻 Author
+Jay Sharma
 
